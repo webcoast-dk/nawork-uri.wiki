@@ -27,7 +27,7 @@ nawork-uri does not use a fixed set of transformations like cooluri, but uses a 
 
 Each transformation service must at least have a corresponding transformation configuration. For simple configurations with only one settings level this is sufficient. If the configuration is more complex, like e.g. in the PagePath\TransformationService an additional configuration reader is necessary. All the classes (TransformationService, TransformationConfiguration and ConfigurationReader) must reside in the same namespace, e.g. \Vendor\MyExt\Transformation\ as the class names are automatically built based on the transformation service's class name.
 
-See which [transformation services](../Transformation-services) are provided by nawork-uri and what configuration options are available for them.
+See which [transformation services](Transformation-services) are provided by nawork-uri and what configuration options are available for them.
 
 # Configuration
 The configuration files are written in XML like with cooluri. The XML files are compiled into a php object and stored via the caching framework. The configuration files can inherit from each other. E.g. is there a default configuration that contains several useful settings like characters replacement for special german, french, cyrillic and more characters. Furthermore does it contain default settings for the page path. You can use the "extends" attribute in several places to get this configuration block from another registered configuration before applying the options from the current file. See [configuration examples] (../Configuration-examples) how this is done.

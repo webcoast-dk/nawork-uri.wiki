@@ -146,7 +146,7 @@ This would transform an offset value of "30" into "3" in the url.
 ```
 Expecting that language 0 is german, this would transform the page value of "1" into "seite-1" for german and "page-1" for all other languages.
 
-## ValueMap
+## ValueMap (fixed mapping)
 This transformation service uses a fixed mapping for the parameter value.
 
 The available properties are:

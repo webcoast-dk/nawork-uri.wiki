@@ -41,6 +41,9 @@ Use ConfigurationUtility::registerConfiguration($identifier) where $identifier i
 
 To activate a configuration for a specific domain, you have to select it in the corresponding domain record. If a domain record does not have a configuration set but you point it via the "master domain record" field to another domain record, the referenced records configuration is used.
 
+# Page found/page not accessible handling
+To be written...
+
 # Contact & contribution
 This wiki is not expected to be complete. If you are missing something, feel free to write us an email. Open up an issue if you think you have found a bug.
 

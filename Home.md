@@ -40,3 +40,8 @@ Use ConfigurationUtility::registerConfiguration($domain) where $domain is the ho
 Use ConfigurationUtility::registerConfiguration($identifier) where $identifier is a identifier the configuration is later shown in the configuration selection field in the domain records. You can use camel cased or underscored syntax for the identifier. The identifier is then converted to spaced format for the label. If the identifier does **not** start with a domain, e.g. www.work.de it is capitalised to provide the best possible readability.
 
 To activate a configuration for a specific domain, you have to select it in the corresponding domain record. If a domain record does not have a configuration set but you point it via the "master domain record" field to another domain record, the referenced records configuration is used.
+
+# Contact & contribution
+This wiki is not expected to be complete. If you are missing something, feel free to write us an email. Open up an issue if you think you have found a bug.
+
+If like to contribute you are welcome to fork the repository and create a pull request.

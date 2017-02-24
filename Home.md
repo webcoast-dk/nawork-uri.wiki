@@ -42,7 +42,20 @@ Use ConfigurationUtility::registerConfiguration($identifier) where $identifier i
 To activate a configuration for a specific domain, you have to select it in the corresponding domain record. If a domain record does not have a configuration set but you point it via the "master domain record" field to another domain record, the referenced records configuration is used.
 
 # Page found/page not accessible handling
-To be written...
+nawork-uri supports page not found, as well as page not accessible handling. The page not found handling is called, after a user has requested a url that is not known to nawork-uri. The page not found handling can also be called when a non-existing page id/alias is requested. To use nawork-uri's page not found handling you need to set  
+
+    $GLOBALS['TYPO3_CONF_VARS']['FE']['pageNotFound_handling'] = 'USER_FUNCTION:Nawork\\NaworkUri\\Controller\\Frontend\\UrlController->handlePageNotFound'
+
+Having this set you can also use the page not accessible. This is called, after you have requested a page but you are missing the rights to see this page, because you need to be logged in. We recommend setting this because it catches all page not found cases that are thrown by the TYPO3 frontend itself, e.g. if an extension calls `$GLOBALS['TSFE']->pageNotFoundAndExit();`
+
+Both cases (page not found and page not accessible) support 3 behaviors:  
+1. Message: This simply outputs the configured string as html.  
+2. Redirect: This redirects the user to the configured url.  
+3. Page: The most common use case, where a configured url is fetched or a given page rendered and output.
+
+The cases 1 and 3 use the configured http status, while case 2 uses a 301 status and is therefore not a real 404.
+
+Read more about the page not found handling on the [dedicated wiki page](Page-not-found-handling).
 
 # Contact & contribution
 This wiki is not expected to be complete. If you are missing something, feel free to write us an email. Open up an issue if you think you have found a bug.

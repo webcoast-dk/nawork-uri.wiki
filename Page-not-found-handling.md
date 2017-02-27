@@ -61,4 +61,4 @@ You can register you slots for the above mentioned signals by calling
         'beforeInternal404Request'
     );
 
-This feature was mainly implemented by Marcel Schuber from SICOR KDL GmbH. We appreciate you contribution.
+This feature was mainly implemented by Marcel Schuhbauer from SICOR KDL GmbH. We appreciate you contribution.

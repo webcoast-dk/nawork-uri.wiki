@@ -1,7 +1,6 @@
-# Configuration examples
 Let's take a look at some examples.
 
-## Default configuration
+# Default configuration
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <nawork_uri>
@@ -145,7 +144,7 @@ Let's take a look at some examples.
 </nawork_uri>
 ```
 
-## Extending the default configuration
+# Extending the default configuration
 If the above configuration is registered with the identifier `default`, we can use the following configuration to extend `default`.
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
